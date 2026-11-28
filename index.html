@@ -11,6 +11,7 @@ body{margin:0;background:#FFFFFF}
 a{color:#1B2B45}a:hover{color:#111C2E}
 details summary{cursor:pointer;list-style:none}
 details summary::-webkit-details-marker{display:none}
+.mais{align-self:flex-start;flex:0 0 auto;width:1em;text-align:center}
 details[open] .mais{transform:rotate(45deg)}
 a:focus-visible,summary:focus-visible{outline:2px solid #1B2B45;outline-offset:3px}
 .hero-ft{-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 38%);mask-image:linear-gradient(to right,transparent 0%,#000 38%)}
@@ -31,21 +32,57 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-WPZMNR2FK9');
 </script>
+<style>
+@media(max-width:600px){
+.nav-tx{display:none!important}
+.m-px{padding-left:20px!important;padding-right:20px!important}
+.m-pt{padding-top:64px!important}
+.m-pb{padding-bottom:64px!important}
+header>div{gap:12px!important;flex-wrap:nowrap!important;padding-top:14px!important;padding-bottom:14px!important}
+header a[href="#e-inicio"]{gap:10px!important}
+header a[href="#e-inicio"]>span:first-child{font-size:30px!important}
+header a[href="#e-inicio"]>span:last-child{padding-left:10px!important}
+header a[href="#e-inicio"]>span:last-child>span:first-child{font-size:14px!important}
+header a[href="#e-inicio"]>span:last-child>span:last-child{font-size:12px!important}
+header nav a[href^="tel:"]{font-size:14px!important;white-space:nowrap}
+.hero-ft{height:260px!important}
+.hero-tx{gap:18px!important}
+.hero-tx>div{gap:18px!important}
+.hero-tx h1{font-size:38px!important}
+.hero-tx h1+p{font-size:17px!important}
+h2{font-size:36px!important;line-height:1.05!important}
+h3{font-size:32px!important}
+.addr{text-align:left!important}
+.bubble{padding:22px 20px!important;gap:12px!important}
+.bubble p{font-size:21px!important}
+#e-sobre img{aspect-ratio:1/1!important}
+#e-sobre>div{gap:28px!important}
+.m-foot{padding-bottom:96px!important}
+header a[href="#e-inicio"]>span:last-child>span{white-space:nowrap}
+}
+@media(max-width:380px){
+header a[href="#e-inicio"]>span:last-child>span:last-child{font-size:11px!important}
+header nav a[href^="tel:"]{font-size:13px!important}
+header a[href="#e-inicio"]{gap:8px!important}
+header a[href="#e-inicio"]>span:first-child{font-size:26px!important}
+header a[href="#e-inicio"]>span:last-child{padding-left:8px!important}
+}
+</style>
 </head>
 <body>
 <div style="font-family: Inter, Arial, sans-serif; color: #141414; background: #FFFFFF; font-size: 17px; line-height: 1.6">
 
 <header style="border-bottom: 1px solid #E4E4E4">
-<div style="max-width: 1280px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between">
+<div class="m-px" style="max-width: 1280px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between">
 <a href="#e-inicio" style="text-decoration: none; display: flex; align-items: center; gap: 14px; color: #141414">
 <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: 40px; line-height: 1; color: #1B2B45">NG</span>
 <span style="display: flex; flex-direction: column; line-height: 1.25; border-left: 1px solid #D0D0D0; padding-left: 14px"><span style="font-weight: 600; font-size: 15px">Neimar Goulart</span><span style="font-size: 13px; color: #5E5E5E">Advocacia · OAB/RS 113.326</span></span>
 </a>
 <nav style="display: flex; flex-wrap: wrap; gap: 4px 28px; align-items: center; font-size: 15px">
-<a href="#e-areas" style="color: #141414; text-decoration: none; padding: 10px 0">Áreas</a>
-<a href="#e-sobre" style="color: #141414; text-decoration: none; padding: 10px 0">Dr. Neimar</a>
-<a href="#e-duvidas" style="color: #141414; text-decoration: none; padding: 10px 0">Perguntas</a>
-<a href="#e-contato" style="color: #141414; text-decoration: none; padding: 10px 0">Contato</a>
+<a class="nav-tx" href="#e-areas" style="color: #141414; text-decoration: none; padding: 10px 0">Áreas</a>
+<a class="nav-tx" href="#e-sobre" style="color: #141414; text-decoration: none; padding: 10px 0">Dr. Neimar</a>
+<a class="nav-tx" href="#e-duvidas" style="color: #141414; text-decoration: none; padding: 10px 0">Perguntas</a>
+<a class="nav-tx" href="#e-contato" style="color: #141414; text-decoration: none; padding: 10px 0">Contato</a>
 <a href="tel:+5551996034029" style="color: #141414; text-decoration: none; padding: 10px 0; font-weight: 600">(51) 99603-4029</a>
 <a class="zap-head" href="https://wa.me/5551996034029" target="_blank" rel="noopener" style="background: #1B2B45; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 2px">Conversar pelo WhatsApp</a>
 </nav>
@@ -54,7 +91,7 @@ gtag('config', 'G-WPZMNR2FK9');
 
 <section id="e-inicio" class="hero" style="position: relative; overflow: hidden; background: #FFFFFF">
 <img class="hero-ft" src="images/neimar-retrato.jpg" alt="Dr. Neimar Goulart" style="position: absolute; top: 0; right: 0; bottom: 0; width: 58%; height: 100%; object-fit: cover; object-position: 55% 18%; display: block">
-<div class="hero-tx" style="position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 96px 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 26px; min-height: 820px"><div style="max-width: 620px; display: flex; flex-direction: column; gap: 26px">
+<div class="hero-tx m-px m-pb" style="position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 96px 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 26px; min-height: 820px"><div style="max-width: 620px; display: flex; flex-direction: column; gap: 26px">
 <span style="font-size: 14px; color: #5E5E5E">Advogado em Porto Alegre · Previdenciário e Sucessões</span>
 <h1 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5vw, 74px); line-height: 1; letter-spacing: -0.015em; color: #141414; text-wrap: balance">INSS ou herança: você não precisa enfrentar isso sozinho.</h1>
 <p style="margin: 0; font-size: 19px; color: #3D3D3D; max-width: 560px">Do pedido no INSS ao inventário, você fala direto com o Dr. Neimar Goulart, entende cada etapa e sabe o que esperar antes de decidir.</p>
@@ -72,23 +109,23 @@ gtag('config', 'G-WPZMNR2FK9');
 </section>
 
 <section style="background: #1B2B45; color: #FFFFFF">
-<div style="max-width: 1280px; margin: 0 auto; padding: 104px 32px 96px">
+<div class="m-px m-pt m-pb" style="max-width: 1280px; margin: 0 auto; padding: 104px 32px 96px">
 <h2 style="margin: 0 0 10px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1.05; color: #FFFFFF; text-wrap: balance">Você se reconhece em alguma destas situações?</h2>
 <p style="margin: 0 0 40px; color: #C9D3E3; max-width: 560px">São as dúvidas que mais aparecem no atendimento. Nenhuma delas precisa ser resolvida no escuro.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
-<div style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
+<div class="bubble" style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
 <p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 25px; line-height: 1.25; color: #F5F2EC">"Recebi uma carta do INSS negando o benefício e não entendi o motivo."</p>
 <span style="font-size: 13px; font-weight: 600; color: #C9A66B">Benefício negado</span>
 </div>
-<div style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
+<div class="bubble" style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
 <p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 25px; line-height: 1.25; color: #F5F2EC">"Estou perto de completar o tempo, mas não sei se compensa pedir agora."</p>
 <span style="font-size: 13px; font-weight: 600; color: #C9A66B">Hora de se aposentar</span>
 </div>
-<div style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
+<div class="bubble" style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
 <p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 25px; line-height: 1.25; color: #F5F2EC">"Minha mãe deixou um apartamento e ninguém sabe por onde começar."</p>
 <span style="font-size: 13px; font-weight: 600; color: #C9A66B">Inventário</span>
 </div>
-<div style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
+<div class="bubble" style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
 <p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 25px; line-height: 1.25; color: #F5F2EC">"Quero decidir em vida como meus bens vão ficar para os filhos."</p>
 <span style="font-size: 13px; font-weight: 600; color: #C9A66B">Testamento e planejamento</span>
 </div>
@@ -97,7 +134,7 @@ gtag('config', 'G-WPZMNR2FK9');
 </div>
 </section>
 
-<section id="e-areas" style="max-width: 1280px; margin: 0 auto; padding: 112px 32px 96px">
+<section class="m-px m-pt m-pb" id="e-areas" style="max-width: 1280px; margin: 0 auto; padding: 112px 32px 96px">
 <div style="display: flex; flex-wrap: wrap; gap: 16px 64px; justify-content: space-between; align-items: flex-end; margin-bottom: 56px">
 <h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1; letter-spacing: -0.01em; color: #141414">No que o escritório atua</h2>
 <p style="margin: 0; max-width: 440px; color: #3D3D3D">Dois campos do Direito que aparecem em momentos decisivos da vida: a aposentadoria e a organização da herança.</p>
@@ -116,7 +153,7 @@ gtag('config', 'G-WPZMNR2FK9');
 </div>
 </section>
 
-<section style="max-width: 1280px; margin: 0 auto; padding: 0 32px 112px">
+<section class="m-px m-pb" style="max-width: 1280px; margin: 0 auto; padding: 0 32px 112px">
 <h2 style="margin: 0 0 48px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1">Do primeiro contato ao fim do caso</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 48px">
 <div style="border-top: 1px solid #141414; padding-top: 20px"><p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 30px">Você explica</p><p style="margin: 8px 0 0; color: #3D3D3D">Mande uma mensagem ou marque um horário e conte o que aconteceu, com as suas palavras.</p></div>
@@ -126,7 +163,7 @@ gtag('config', 'G-WPZMNR2FK9');
 </section>
 
 <section id="e-sobre" style="background: #F4F4F2">
-<div style="max-width: 1280px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 56px 80px; align-items: center">
+<div class="m-px m-pt m-pb" style="max-width: 1280px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 56px 80px; align-items: center">
 <img src="images/neimar-poltrona.jpg" alt="Dr. Neimar Goulart sentado em poltrona azul" style="display: block; flex: 1 1 340px; max-width: 460px; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% 30%">
 <div style="flex: 999 1 480px; display: flex; flex-direction: column; gap: 20px">
 <h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1">Dr. Neimar Goulart</h2>
@@ -141,7 +178,7 @@ gtag('config', 'G-WPZMNR2FK9');
 </div>
 </section>
 
-<section id="e-duvidas" style="max-width: 1280px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 32px 80px">
+<section class="m-px m-pt m-pb" id="e-duvidas" style="max-width: 1280px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 32px 80px">
 <h2 style="margin: 0; flex: 1 1 300px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1">Perguntas frequentes</h2>
 <div style="flex: 2 1 560px; border-top: 1px solid #141414">
 <details open="" style="border-bottom: 1px solid #D0D0D0; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 20px; font-weight: 600; font-size: 19px">Tive o benefício negado pelo INSS. E agora?<span class="mais" style="font-weight: 400; color: #1B2B45">+</span></summary><p style="margin: 10px 0 0; color: #3D3D3D">Uma negativa não encerra o assunto. Dependendo do motivo, é possível recorrer no próprio INSS ou levar o pedido à Justiça. A carta de indeferimento é o ponto de partida para avaliar o caminho.</p></details>
@@ -153,7 +190,7 @@ gtag('config', 'G-WPZMNR2FK9');
 </section>
 
 <section id="e-contato" style="background: #1B2B45; color: #FFFFFF">
-<div style="max-width: 1280px; margin: 0 auto; padding: 104px 32px 56px; display: flex; flex-wrap: wrap; gap: 40px 80px; align-items: flex-end">
+<div class="m-px m-pt" style="max-width: 1280px; margin: 0 auto; padding: 104px 32px 56px; display: flex; flex-wrap: wrap; gap: 40px 80px; align-items: flex-end">
 <div style="flex: 999 1 520px; display: flex; flex-direction: column; gap: 24px">
 <h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5vw, 72px); line-height: 1; text-wrap: balance">Conte o que está acontecendo.</h2>
 <a href="https://wa.me/5551996034029?text=Ol%C3%A1%2C%20Dr.%20Neimar.%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener" style="align-self: flex-start; background: #FFFFFF; color: #1B2B45; text-decoration: none; font-weight: 600; font-size: 16px; padding: 17px 28px; border-radius: 2px">Conversar pelo WhatsApp</a>
@@ -161,10 +198,10 @@ gtag('config', 'G-WPZMNR2FK9');
 <div style="flex: 1 1 340px; display: flex; flex-direction: column; border-top: 1px solid #3D5074; font-size: 16px">
 <div style="padding: 14px 0; border-bottom: 1px solid #3D5074; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span style="color: #C9D3E3">WhatsApp</span><a href="https://wa.me/5551996034029" target="_blank" rel="noopener" style="color: #FFFFFF; text-decoration: none">(51) 99603-4029</a></div>
 <div style="padding: 14px 0; border-bottom: 1px solid #3D5074; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span style="color: #C9D3E3">E-mail</span><a href="mailto:neimargoulart.adv@gmail.com" style="color: #FFFFFF; text-decoration: none; overflow-wrap: anywhere">neimargoulart.adv@gmail.com</a></div>
-<div style="padding: 14px 0; border-bottom: 1px solid #3D5074; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span style="color: #C9D3E3">Escritório</span><span style="text-align: right">Av. Carlos Gomes, 111, 11º andar<br>Auxiliadora, Porto Alegre</span></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #3D5074; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span style="color: #C9D3E3">Escritório</span><span class="addr" style="text-align: right">Av. Carlos Gomes, 111, 11º andar<br>Auxiliadora, Porto Alegre</span></div>
 </div>
 </div>
-<div style="max-width: 1280px; margin: 0 auto; padding: 20px 32px 28px; display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; font-size: 13px; color: #C9D3E3">
+<div class="m-px m-foot" style="max-width: 1280px; margin: 0 auto; padding: 20px 32px 28px; display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; font-size: 13px; color: #C9D3E3">
 <span>Neimar Goulart Advocacia · OAB/RS 113.326</span>
 <span>Site de caráter informativo, conforme o Provimento 205/2021 da OAB. Nenhuma informação aqui representa promessa de resultado.</span>
 </div>
