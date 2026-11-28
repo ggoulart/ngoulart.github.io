@@ -1,684 +1,174 @@
 <!DOCTYPE html>
-<html lang="en">
-<script type="text/javascript">
-    function whatsapp() {
-        const name = document.getElementById("name").value;
-        const email = document.getElementById("email").value;
-        const message = document.getElementById("message").value;
-        const url = "https://wa.me/5551996034029?text=" + "*Nome :* " + name + "%0a" + "*Email :* " + email + "%0a" + message;
-        window.open(url, '_blank').focus();
-    }
-</script>
+<html lang="pt-BR">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <title>Neimar Goulart Advocacia</title>
-    <link rel="icon" type="image/x-icon" href="/assets/images/nbg2.jpg">
-
-    <meta name="description" content="Neimar Goulart Advocacia & Assessoria Empresarial">
-    <meta name="keywords" content="neimar goulart advocacia assessoria empresarial porto alegre">
-
-    <link href="https://fonts.googleapis.com/css?family=Crimson+Text:400,400i,600|Montserrat:200,300,400"
-          rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/bootstrap/bootstrap.css">
-    <link rel="stylesheet" href="assets/fonts/ionicons/css/ionicons.min.css">
-    <link rel="stylesheet" href="assets/fonts/law-icons/font/flaticon.css">
-    <link rel="stylesheet" href="assets/fonts/fontawesome/css/font-awesome.min.css">
-    <link rel="stylesheet" href="assets/css/slick.css">
-    <link rel="stylesheet" href="assets/css/slick-theme.css">
-    <link rel="stylesheet" href="assets/css/helpers.css">
-    <link rel="stylesheet" href="assets/css/style.css">
-</head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neimar Goulart Advocacia · Previdenciário e Sucessões · Porto Alegre</title>
+<meta name="description" content="Advocacia em Direito Previdenciário e Sucessões em Porto Alegre. Atendimento pessoal com o Dr. Neimar Goulart, OAB/RS 113.326.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#1B2B45}a:hover{color:#111C2E}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details[open] .mais{transform:rotate(45deg)}
+a:focus-visible,summary:focus-visible{outline:2px solid #1B2B45;outline-offset:3px}
+.hero-ft{-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 38%);mask-image:linear-gradient(to right,transparent 0%,#000 38%)}
+@media(max-width:820px){.hero-ft{position:relative!important;width:100%!important;height:440px!important;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 100%);mask-image:linear-gradient(to bottom,#000 70%,transparent 100%)}.hero-tx{min-height:0!important;padding-top:8px!important}}
+</style>
+<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
+<style>
+.zap-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.22);transition:background .2s}
+.zap-float:hover{background:#1EBE5B}.zap-float:focus-visible{outline:2px solid #1B2B45;outline-offset:3px}
+@media(max-width:600px){.zap-head{display:none!important}}
+@media(prefers-reduced-motion:reduce){.zap-float{transition:none}}
+</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WPZMNR2FK9"></script>
 <script>
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-        dataLayer.push(arguments);
-    }
-
-    gtag('js', new Date());
-
-    gtag('config', 'G-WPZMNR2FK9');
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-WPZMNR2FK9');
 </script>
-<body data-spy="scroll" data-target="#pb-navbar" data-offset="200">
+</head>
+<body>
+<div style="font-family: Inter, Arial, sans-serif; color: #141414; background: #FFFFFF; font-size: 17px; line-height: 1.6">
 
-<nav class="navbar navbar-expand-lg navbar-dark pb_navbar pb_scrolled-light" id="pb-navbar">
-    <div class="container">
-        <a class="navbar-brand" href="index.html">Neimar Goulart Advocacia</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#probootstrap-navbar"
-                aria-controls="probootstrap-navbar" aria-expanded="false" aria-label="Toggle navigation">
-            <span><i class="ion-navicon"></i></span>
-        </button>
-        <div class="collapse navbar-collapse" id="probootstrap-navbar">
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item"><a class="nav-link" href="#section-home">Início</a></li>
-                <li class="nav-item"><a class="nav-link" href="#section-about">Sobre</a></li>
-                <li class="nav-item"><a class="nav-link" href="#section-why-us">Áreas de Atuação</a></li>
-                <!--            <li class="nav-item"><a class="nav-link" href="#section-practicing-areas">Practicing areas</a></li>-->
-                <!--            <li class="nav-item"><a class="nav-link" href="#section-attorneys">Attorneys</a></li>-->
-                <!--            <li class="nav-item"><a class="nav-link" href="#section-testimonials">Testimonials</a></li>-->
-                <li class="nav-item"><a class="nav-link" href="#section-contact">Fale Conosco</a></li>
-            </ul>
-        </div>
-    </div>
+<header style="border-bottom: 1px solid #E4E4E4">
+<div style="max-width: 1280px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between">
+<a href="#e-inicio" style="text-decoration: none; display: flex; align-items: center; gap: 14px; color: #141414">
+<span style="font-family: 'DM Serif Display', Georgia, serif; font-size: 40px; line-height: 1; color: #1B2B45">NG</span>
+<span style="display: flex; flex-direction: column; line-height: 1.25; border-left: 1px solid #D0D0D0; padding-left: 14px"><span style="font-weight: 600; font-size: 15px">Neimar Goulart</span><span style="font-size: 13px; color: #5E5E5E">Advocacia · OAB/RS 113.326</span></span>
+</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 4px 28px; align-items: center; font-size: 15px">
+<a href="#e-areas" style="color: #141414; text-decoration: none; padding: 10px 0">Áreas</a>
+<a href="#e-sobre" style="color: #141414; text-decoration: none; padding: 10px 0">O advogado</a>
+<a href="#e-duvidas" style="color: #141414; text-decoration: none; padding: 10px 0">Perguntas</a>
+<a href="tel:+5551996034029" style="color: #141414; text-decoration: none; padding: 10px 0; font-weight: 600">(51) 99603-4029</a>
+<a class="zap-head" href="https://wa.me/5551996034029" target="_blank" rel="noopener" style="background: #1B2B45; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 2px">Conversar pelo WhatsApp</a>
 </nav>
-<!-- END nav -->
-
-<section class="pb_cover_v1 text-left cover-bg-black cover-bg-opacity-4"
-         style="background-image: url(assets/images/capa1_low.jpg)" id="section-home">
-    <div class="container">
-        <div class="row align-items-center justify-content-end">
-            <div class="col-md-6  order-md-1">
-
-                <h2 class="heading mb-3">Neimar Goulart</h2>
-                <div class="sub-heading"><p class="mb-5">Advocacia & Assessoria Empresarial</p>
-                    <p><a href="#section-contact" role="button"
-                          class="btn smoothscroll pb_outline-light btn-xl pb_font-13 p-4 rounded-0 pb_letter-spacing-2">Consulta
-                        gratuita</a></p>
-                </div>
-
-            </div>
-        </div>
-    </div>
-</section>
-<!-- END section -->
-
-
-<section class="pb_section pb_section_v1" data-section="about" id="section-about">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-5 pr-md-5 pr-sm-0">
-                <h2 class="mt-0 heading-border-top mb-3 font-weight-normal">Sobre</h2>
-                <p>O Advogado Neimar, inscrito na OAB/RS sob o número 113.326, é um profissional altamente qualificado e
-                    dedicado à prática do Direito. Bacharel em Direito pela renomada Universidade Ritter dos Reis,
-                    possui uma sólida formação acadêmica que o habilita a lidar com diversos desafios jurídicos. Além
-                    disso, seu aprimoramento em Direito Previdenciário pelo IAPA JUS em São Paulo e sua pós-graduação em
-                    Direito de Família e Sucessões pela FMP demonstram seu compromisso em oferecer o melhor suporte
-                    legal nas áreas em que atua.</p>
-                <p>Como membro ativo da Comissão da Jovem Advocacia da OAB/RS no triênio 2019/2021, Neimar tem se
-                    destacado como um profissional engajado e atualizado, sempre buscando a melhor defesa dos interesses
-                    de seus clientes. Sua expertise jurídica aliada a sua paixão pelo Direito tornam-no um parceiro
-                    confiável e competente na resolução de questões legais complexas.</p>
-            </div>
-            <div class="col-lg-7">
-                <div class="images">
-                    <img class="img1 img-about" src="assets/images/sobre_low.jpg" alt="free Template by uicookies.com">
-                    <!--              <img class="img2" src="assets/images/800x500_img_1.jpg" alt="free Template by uicookies.com">-->
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-<!-- END section -->
-
-
-<!--    <section class="pb_section bg-light">-->
-<!--      <div class="container">-->
-<!--        <div class="row">-->
-<!--          <div class="col-md">-->
-<!--            <div class="media pb_media_v2 d-block text-center mb-3">-->
-<!--              <div class="icon border border-gray rounded-circle d-block mr-3 display-4 mx-auto mb-4"><i class="flaticon text-secondary flaticon-jury"></i></div>-->
-<!--              <div class="media-body">-->
-<!--                <h3 class="mt-0 pb_font-20">Group of Lawyers</h3>-->
-<!--                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-<!--          <div class="col-md">-->
-<!--            <div class="media pb_media_v2 d-block text-center  mb-3">-->
-<!--              <div class="icon border border-gray rounded-circle d-flex mr-3 display-4 mx-auto mb-4"><i class="flaticon text-secondary flaticon-law"></i></div>-->
-<!--              <div class="media-body">-->
-<!--                <h3 class="mt-0 pb_font-20">No One is Above The Law</h3>-->
-<!--                <p>Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-<!--          <div class="col-md">-->
-<!--            <div class="media pb_media_v2 d-block text-center  mb-3">-->
-<!--              <div class="icon border border-gray rounded-circle d-flex mr-3 display-4 mx-auto mb-4"><i class="flaticon text-secondary flaticon-courthouse"></i></div>-->
-<!--              <div class="media-body">-->
-<!--                <h3 class="mt-0 pb_font-20">Hall of Justice</h3>-->
-<!--                <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-<!--        </div>-->
-<!--      </div>-->
-<!--    </section>-->
-<!-- END section -->
-
-<!--    <section class="pb_sm_py_cover text-center cover-bg-black cover-bg-opacity-4" style="background-image: url(assets/images/1900x1200_img_3.jpg)">-->
-<!--      <div class="container">-->
-
-<!--        <div class="row align-items-center">-->
-<!--          <div class="col-md-12">-->
-<!--            <h2 class="heading mb-3">Free Consultation</h2>-->
-<!--            <p class="sub-heading mb-5 pb_color-light-opacity-8">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>-->
-<!--            <p><a href="#section-contact" role="button" class="btn smoothscroll pb_outline-light p-3 rounded-0 pb_font-13 pb_letter-spacing-2">Get Started</a></p>-->
-<!--          </div>  -->
-<!--        </div>-->
-
-<!--      </div>-->
-<!--    </section>-->
-<!-- END section -->
-
-<section class="pb_section" data-section="why-us" id="section-why-us">
-    <div class="container">
-        <div class="row justify-content-md-center text-center mb-5">
-            <div class="col-lg-7">
-                <h2 class="mt-0 heading-border-top font-weight-normal">Áreas de Atuação</h2>
-                <!--            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-lg-7">
-                <div class="images right">
-                    <img class="img1 img-fluid" src="assets/images/justice_low.jpg">
-                    <!--              <img class="img2" src="assets/images/800x500_img_1.jpg" alt="free Template by uicookies.com">-->
-                </div>
-            </div>
-            <div class="col-lg-5 pl-md-5 pl-sm-0">
-                <div id="exampleAccordion" class="pb_accordion" data-children=".item">
-                    <div class="item">
-                        <a data-toggle="collapse" data-parent="#exampleAccordion" href="#exampleAccordion1"
-                           aria-expanded="true" aria-controls="exampleAccordion1" class="pb_font-18">Direito
-                            Administrativo</a>
-                        <div id="exampleAccordion1" class="collapse show" role="tabpanel">
-                            <p>Atuamos na esfera administrativa e judicial. Assessoria para Licitações e contratos com a
-                                adm. pública, assessoria para concessionárias e permissionárias de serviços público.
-                                Recursos de multas. Emitimos Parecer. Responsabilidade Civil do Estado, Responsabilidade
-                                do estado pela prática de atos judiciais, Reparação dos danos.</p>
-                        </div>
-                    </div>
-                    <div class="item">
-                        <a data-toggle="collapse" data-parent="#exampleAccordion" href="#exampleAccordion2"
-                           aria-expanded="false" aria-controls="exampleAccordion2" class="pb_font-18">Direito Civil</a>
-                        <div id="exampleAccordion2" class="collapse" role="tabpanel">
-                            <p>Assessoria e ações pertinentes ao interesse da empresa, na área imobiliária, ambiental,
-                                sucessões, uso indevido da imagem, financiamentos, leasings, usucapião.</p>
-                        </div>
-                    </div>
-                    <div class="item">
-                        <a data-toggle="collapse" data-parent="#exampleAccordion" href="#exampleAccordion3"
-                           aria-expanded="false" aria-controls="exampleAccordion3" class="pb_font-18">Direito
-                            Empresarial</a>
-                        <div id="exampleAccordion3" class="collapse" role="tabpanel">
-                            <p>Contratos, Direito do Consumidor, Registro de Marcas e Patentes, Propriedade Intelectual,
-                                Recuperação Judicial, Concordata, Falência. Assessoria em elaboração de Atas das AGE
-                                e/ou AGO, Abertura de Capital, Incorporação, Holding, Representação junto ao CVM
-                                Contratos Sociais, Fusões, Aquisições, Cisões. Representação em assembleia de
-                                acionistas.</p>
-                        </div>
-                    </div>
-                    <div class="item">
-                        <a data-toggle="collapse" data-parent="#exampleAccordion" href="#exampleAccordion4"
-                           aria-expanded="false" aria-controls="exampleAccordion4" class="pb_font-18">Direito de Família
-                            & Sucessões</a>
-                        <div id="exampleAccordion4" class="collapse" role="tabpanel">
-                            <p>Contratos pré-nupciais; Divórcios judiciais e extrajudiciais; Reconhecimento e Dissolução
-                                de União Estável; Ações de Alimentos; Regulamentação de convivência familiar;
-                                Investigação de paternidade; Guarda e adoção; Tutela e Curatela. Planejamento
-                                Sucessório; Inventário judicial e definição de herança entre os herdeiros; Inventário
-                                extrajudicial.</p>
-                        </div>
-                    </div>
-                    <div class="item">
-                        <a data-toggle="collapse" data-parent="#exampleAccordion" href="#exampleAccordion5"
-                           aria-expanded="false" aria-controls="exampleAccordion5" class="pb_font-18">Direito
-                            Previdenciário</a>
-                        <div id="exampleAccordion5" class="collapse" role="tabpanel">
-                            <p>Busca pela efetivação dos direitos do segurado no INSS, na esfera judicial. Planejamento
-                                de aposentadoria, inclusão do tempo de contribuição no CNIS, auxílio doença,
-                                aposentadoria por tempo de contribuição, aposentadoria por invalidez, aposentadoria
-                                especial, revisão de aposentadoria.</p>
-                        </div>
-                    </div>
-                    <div class="item">
-                        <a data-toggle="collapse" data-parent="#exampleAccordion" href="#exampleAccordion6"
-                           aria-expanded="false" aria-controls="exampleAccordion6" class="pb_font-18">Direito
-                            Trabalhista</a>
-                        <div id="exampleAccordion6" class="collapse" role="tabpanel">
-                            <p>Assessoria & consultoria para Departamento Pessoal – RH, Adequação da Legislação na
-                                rotina de trabalho. Contestações Judiciais e Recursos, intermediação com Sindicatos.
-                                Ações Trabalhistas.</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-</section>
-<!-- END section -->
-
-<!--    <section class="pb_section">-->
-<!--      <div class="multiple-items pb_slide_v1">-->
-<!--        <div>-->
-<!--          <a href="#" class="link-block">-->
-<!--            <img src="assets/images/1900x1200_img_4.jpg" alt="" class="img-fluid">-->
-<!--            <div class="slide-text">-->
-<!--              <h2>Criminal Law</h2>-->
-<!--              <p>Read More</p>-->
-<!--            </div>-->
-<!--          </a>-->
-<!--        </div>-->
-<!--        <div>-->
-<!--          <a href="#" class="link-block">-->
-<!--            <img src="assets/images/1900x1200_img_2.jpg" alt="" class="img-fluid">-->
-<!--            <div class="slide-text">-->
-<!--              <h2>Migration Law</h2>-->
-<!--              <span>Read More</span>-->
-<!--            </div>-->
-<!--          </a>-->
-<!--        </div>-->
-<!--        <div>-->
-<!--          <a href="#" class="link-block">-->
-<!--            <img src="assets/images/1900x1200_img_3.jpg" alt="" class="img-fluid">-->
-<!--            <div class="slide-text">-->
-<!--              <h2>Civil Rights</h2>-->
-<!--              <span>Read More</span>-->
-<!--            </div>-->
-<!--          </a>-->
-<!--        </div>-->
-<!--        <div>-->
-<!--          <a href="#" class="link-block">-->
-<!--            <img src="assets/images/1900x1200_img_4.jpg" alt="" class="img-fluid">-->
-<!--            <div class="slide-text">-->
-<!--              <h2>Property Law</h2>-->
-<!--              <span>Read More</span>-->
-<!--            </div>-->
-<!--          </a>-->
-<!--        </div>-->
-<!--        <div>-->
-<!--          <a href="#" class="link-block">-->
-<!--            <img src="assets/images/1900x1200_img_1.jpg" alt="" class="img-fluid">-->
-<!--            <div class="slide-text">-->
-<!--              <h2>Civil Rights</h2>-->
-<!--              <span>Read More</span>-->
-<!--            </div>-->
-<!--          </a>-->
-<!--        </div>-->
-<!--        <div>-->
-<!--          <a href="#" class="link-block">-->
-<!--            <img src="assets/images/1900x1200_img_2.jpg" alt="" class="img-fluid">-->
-<!--            <div class="slide-text">-->
-<!--              <h2>State Laws</h2>-->
-<!--              <span>Read More</span>-->
-<!--            </div>-->
-<!--          </a>-->
-<!--        </div>-->
-<!--        <div>-->
-<!--          <a href="#" class="link-block">-->
-<!--            <img src="assets/images/1900x1200_img_3.jpg" alt="" class="img-fluid">-->
-<!--            <div class="slide-text">-->
-<!--              <h2>Immigration Laws</h2>-->
-<!--              <span>Read More</span>-->
-<!--            </div>-->
-<!--          </a>-->
-<!--        </div>-->
-<!--      </div>-->
-
-<!--    </section>-->
-<!-- END section -->
-
-
-<!--    <section class="pb_section pb_bg-half" data-section="practicing-areas" id="section-practicing-areas">-->
-<!--      <div class="container">-->
-<!--        <div class="row justify-content-md-center text-center mb-5">-->
-<!--          <div class="col-lg-7">-->
-<!--            <h2 class="mt-0 heading-border-top font-weight-normal">Practicing Areas</h2>-->
-<!--            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-<!--          </div>-->
-<!--        </div>-->
-
-<!--        <div class="row">-->
-<!--          <div class="col-md-12">-->
-
-<!--            <div class="single-item pb_slide_v2">-->
-<!--              <div>-->
-<!--                <div class="d-lg-flex d-md-block slide_content">-->
-<!--                  <div class="pb_content-media" style="background-image: url(assets/images/1900x1200_img_4.jpg);"></div>-->
-<!--                  <div class="slide_content-text text-center">-->
-<!--                    <div class="pb_icon_v1"><i class="flaticon text-primary flaticon-handcuffs"></i></div>-->
-<!--                    <h3 class="font-weight-normal mt-0 mb-4">Criminal Law</h3>-->
-<!--                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-<!--                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>-->
-<!--                    <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic life One day however a small line of blind text by the name of Lorem Ipsum decided to leave for the far World of Grammar.</p>-->
-<!--                  </div>-->
-<!--                </div>-->
-<!--              </div>-->
-
-<!--              <div>-->
-<!--                <div class="d-lg-flex d-md-block slide_content">-->
-<!--                  <div class="pb_content-media" style="background-image: url(assets/images/1900x1200_img_2.jpg);"></div>-->
-<!--                  <div class="slide_content-text text-center">-->
-<!--                    <div class="pb_icon_v1"><i class="flaticon text-primary flaticon-wallet"></i></div>-->
-<!--                    <h3 class="font-weight-normal mt-0 mb-4">Financial Law</h3>-->
-<!--                    <p>The Big Oxmox advised her not to do so, because there were thousands of bad Commas, wild Question Marks and devious Semikoli, but the Little Blind Text didn’t listen. She packed her seven versalia, put her initial into the belt and made herself on the way.</p>-->
-
-<!--                    <p>When she reached the first hills of the Italic Mountains, she had a last view back on the skyline of her hometown Bookmarksgrove, the headline of Alphabet Village and the subline of her own road, the Line Lane. Pityful a rethoric question ran over her cheek, then she continued her way.</p>-->
-<!--                  </div>-->
-<!--                </div>-->
-<!--              </div>-->
-
-<!--              <div>-->
-<!--                <div class="d-lg-flex d-md-block slide_content">-->
-<!--                  <div class="pb_content-media" style="background-image: url(assets/images/1900x1200_img_3.jpg);"></div>-->
-<!--                  <div class="slide_content-text text-center">-->
-<!--                    <div class="pb_icon_v1"><i class="flaticon text-primary flaticon-computer-security"></i></div>-->
-<!--                    <h3 class="font-weight-normal mt-0 mb-4">Cyber Crime Law</h3>-->
-<!--                    <p>Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-<!--                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. And if she hasn’t been rewritten, then they are still using her.</p>-->
-<!--                    <p>On her way she met a copy. The copy warned the Little Blind Text, that where it came from it would have been rewritten a thousand times and everything that was left from its origin would be the word "and" and the Little Blind Text should turn around and return to its own, safe country. But nothing the copy said could convince her and so it didn’t take long until a few insidious Copy Writers ambushed her, made her drunk with Longe and Parole and dragged her into their agency, where they abused her for their.</p>-->
-<!--                  </div>-->
-<!--                </div>-->
-<!--              </div>-->
-
-<!--              <div>-->
-<!--                <div class="d-lg-flex d-md-block slide_content">-->
-<!--                  <div class="pb_content-media" style="background-image: url(assets/images/1900x1200_img_4.jpg);"></div>-->
-<!--                  <div class="slide_content-text text-center">-->
-<!--                    <div class="pb_icon_v1"><i class="flaticon text-primary flaticon-courthouse"></i></div>-->
-<!--                    <h3 class="font-weight-normal mt-0 mb-4">Real Estate Law</h3>-->
-<!--                    <p>Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-<!--                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. And if she hasn’t been rewritten, then they are still using her. Original article: Web Designer Notebook | Text from Dummy Text Generator</p>-->
-<!--                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. And if she hasn’t been rewritten, then they are still using her.</p>-->
-<!--                  </div>-->
-<!--                </div>-->
-<!--              </div>-->
-
-<!--              <div>-->
-<!--                <div class="d-lg-flex d-md-block slide_content">-->
-<!--                  <div class="pb_content-media" style="background-image: url(assets/images/1900x1200_img_4.jpg);"></div>-->
-<!--                  <div class="slide_content-text text-center">-->
-<!--                    <div class="pb_icon_v1"><i class="flaticon text-primary flaticon-jury"></i></div>-->
-<!--                    <h3 class="font-weight-normal mt-0 mb-4">Family Law</h3>-->
-<!--                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>-->
-<!--                    <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic life One day however a small line of blind text by the name of Lorem Ipsum decided to leave for the far World of Grammar.</p>-->
-<!--                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. And if she hasn’t been rewritten, then they are still using her.</p>-->
-<!--                  </div>-->
-<!--                </div>-->
-<!--              </div>-->
-
-<!--            </div>-->
-
-<!--          </div>-->
-<!--        </div>-->
-<!--      </div>-->
-<!--    </section>-->
-<!-- END section -->
-
-<!--    <section class="pb_section bg-light bg-image with-overlay" data-section="attorneys" id="section-attorneys" style="background-image: url(assets/images/1900x1200_img_2.jpg)">-->
-<!--      <div class="container">-->
-<!--        <div class="row justify-content-md-center text-center mb-5">-->
-<!--          <div class="col-lg-7">-->
-<!--            <h2 class="mt-0 heading-border-top light font-weight-normal text-white">Attorneys</h2>-->
-<!--            <p class="text-white">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-<!--          </div>-->
-<!--        </div>-->
-<!--        <div class="row">-->
-<!--          <div class="col-md">-->
-<!--            <div class="card text-center pb_card_v1 mb-4">-->
-<!--              <img class="card-img-top rounded-circle w-50 mx-auto" src="assets/images/square_img_5.jpg" alt="Card image cap">-->
-<!--              <div class="card-body">-->
-<!--                <h4 class="card-title mt-0 mb-2">Richard Wilson</h4>-->
-<!--                <h6 class="card-subtitle mb-2">Family Lawyer</h6>-->
-<!--                <p><a href="#">Read Full Bio</a></p>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-<!--          <div class="col-md">-->
-<!--            <div class="card text-center pb_card_v1 mb-4">-->
-<!--              <img class="card-img-top rounded-circle w-50 mx-auto" src="assets/images/square_img_5.jpg" alt="Card image cap">-->
-<!--              <div class="card-body">-->
-<!--                <h4 class="card-title mt-0 mb-2">Steve White</h4>-->
-<!--                <h6 class="card-subtitle mb-2">Financial Lawyer</h6>-->
-<!--                <p><a href="#">Read Full Bio</a></p>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-<!--          <div class="col-md">-->
-<!--            <div class="card text-center pb_card_v1 mb-4">-->
-<!--              <img class="card-img-top rounded-circle w-50 mx-auto" src="assets/images/square_img_5.jpg" alt="Card image cap">-->
-<!--              <div class="card-body">-->
-<!--                <h4 class="card-title mt-0 mb-2">Ryan David</h4>-->
-<!--                <h6 class="card-subtitle mb-2">Business Lawyer</h6>-->
-<!--                <p><a href="#">Read Full Bio</a></p>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-<!--        </div>-->
-<!--      </div>-->
-<!--    </section>-->
-
-
-<!--    <section class="pb_section pb_testimonial_v1" data-section="testimonials" id="section-testimonials">-->
-<!--      <div class="container">-->
-<!--        <div class="row justify-content-md-center text-center mb-5">-->
-<!--          <div class="col-lg-7">-->
-<!--            <h2 class="mt-0 heading-border-top font-weight-normal">Happy Customers</h2>-->
-<!--            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-<!--          </div>-->
-<!--        </div>-->
-<!--        <div class="row justify-content-md-center">-->
-<!--          <div class="col-md-10 col-sm-12 mb-5">-->
-<!--            <div class="single-item-no-arrow pb_slide_v1">-->
-<!--              <div>-->
-<!--                <div class="media">-->
-<!--                  <img class="d-flex img-fluid rounded-circle mb-sm-5" src="assets/images/square_img_5.jpg" alt="Generic placeholder image">-->
-<!--                  <div class="media-body pl-md-5 pl-sm-0">-->
-<!--                    <blockquote>-->
-<!--                      <p>&ldquo;Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.&rdquo;</p>-->
-<!--                      <p class="pb_author"><citeclass="text-uppercase">John Smith</cite> Designer at uicookies.com</p>-->
-<!--                    </blockquote>-->
-<!--                  </div>-->
-<!--                </div>-->
-<!--              </div>-->
-<!--              <div>-->
-<!--                <div class="media">-->
-<!--                  <img class="d-flex img-fluid rounded-circle mb-sm-5" src="assets/images/square_img_5.jpg" alt="Generic placeholder image">-->
-<!--                  <div class="media-body pl-md-5 pl-sm-0">-->
-<!--                    <blockquote>-->
-<!--                      <p>&ldquo;A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.&rdquo;</p>-->
-<!--                      <p class="pb_author"><cite class="text-uppercase">John Smith</cite> Designer at uicookies.com</p>-->
-<!--                    </blockquote>-->
-<!--                  </div>-->
-<!--                </div>-->
-<!--              </div>-->
-<!--            </div>-->
-
-<!--          </div>-->
-
-<!--        </div>-->
-<!--      </div>-->
-<!--    </section>-->
-<!-- END section -->
-
-<!--    <section class="pb_section bg-light">-->
-<!--      <div class="container">-->
-<!--        <div class="row">-->
-<!--          <div class="col-lg">-->
-
-<!--            <div class="media pb_media_v1 mb-5">-->
-<!--              <div class="icon border border-gray rounded-circle d-flex mr-3 display-4 text-primary"><i class="flaticon flaticon-jury"></i></div>-->
-<!--              <div class="media-body">-->
-<!--                <h3 class="mt-0 pb_font-17">Group of Lawyers</h3>-->
-<!--                <p class="pb_font-14">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>-->
-<!--              </div>-->
-<!--            </div>-->
-
-<!--          </div>-->
-<!--          <div class="col-lg">-->
-<!--            <div class="media pb_media_v1 mb-5">-->
-<!--              <div class="icon border border-gray rounded-circle d-flex mr-3 display-4 text-primary"><i class="flaticon flaticon-law"></i></div>-->
-<!--              <div class="media-body">-->
-<!--                <h3 class="mt-0 pb_font-17">No One is Above The Law</h3>-->
-<!--                <p class="pb_font-14">Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-<!--          <div class="col-lg">-->
-<!--            <div class="media pb_media_v1 mb-5">-->
-<!--              <div class="icon border border-gray rounded-circle d-flex mr-3 display-4 text-primary"><i class="flaticon flaticon-courthouse"></i></div>-->
-<!--              <div class="media-body">-->
-<!--                <h3 class="mt-0 pb_font-17">Hall of Justice</h3>-->
-<!--                <p class="pb_font-14">It is a paradisematic country, in which roasted parts of sentences fly into your mouth decided to leave for the far World of Grammar.</p>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-<!--          <div class="w-100"></div>-->
-<!--          <div class="col-lg">-->
-
-<!--            <div class="media pb_media_v1 mb-5">-->
-<!--              <div class="icon border border-gray rounded-circle d-flex mr-3 display-4 text-primary"><i class="flaticon flaticon-jury"></i></div>-->
-<!--              <div class="media-body">-->
-<!--                <h3 class="mt-0 pb_font-17">Family Law</h3>-->
-<!--                <p class="pb_font-14">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>-->
-<!--              </div>-->
-<!--            </div>-->
-
-<!--          </div>-->
-<!--          <div class="col-lg">-->
-<!--            <div class="media pb_media_v1 mb-5">-->
-<!--              <div class="icon border border-gray rounded-circle d-flex mr-3 display-4 text-primary"><i class="flaticon flaticon-courthouse"></i></div>-->
-<!--              <div class="media-body">-->
-<!--                <h3 class="mt-0 pb_font-17">No One is Above The Law</h3>-->
-<!--                <p class="pb_font-14">Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-<!--          <div class="col-lg">-->
-<!--            <div class="media pb_media_v1 mb-5">-->
-<!--              -->
-<!--              <div class="icon border border-gray rounded-circle d-flex mr-3 display-4 text-primary"><i class="flaticon flaticon-law"></i></div>-->
-<!--              <div class="media-body">-->
-<!--                <h3 class="mt-0 pb_font-17">Hall of Justice</h3>-->
-<!--                <p class="pb_font-14">It is a paradisematic country, in which roasted parts of sentences fly into your mouth decided to leave for the far World of Grammar.</p>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-
-<!--        </div>-->
-<!--      </div>-->
-<!--    </section>-->
-
-
-<section class="pb_section" data-section="contact" id="section-contact">
-    <div class="container">
-
-        <div class="row justify-content-md-center text-center mb-5">
-            <div class="col-lg-7">
-                <h2 class="mt-0 heading-border-top font-weight-normal">Fale Conosco</h2>
-                <!--            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-            </div>
-        </div>
-
-
-        <div class="row">
-            <div class="col-md-8 pr-md-5 pr-sm-0 mb-4">
-                <form action="#">
-                    <div class="row">
-                        <div class="col-md">
-                            <div class="form-group">
-                                <label for="name">Nome</label>
-                                <input type="text" class="form-control p-3 rounded-0" id="name">
-                            </div>
-                        </div>
-                        <div class="col-md">
-                            <div class="form-group">
-                                <label for="email">Email</label>
-                                <input type="text" class="form-control p-3 rounded-0" id="email">
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="message">Mensagem</label>
-                        <textarea cols="30" rows="10" class="form-control p-3 rounded-0" id="message"></textarea>
-                    </div>
-                    <div class="form-group">
-                        <input type="submit" class="btn pb_outline-dark pb_font-13 pb_letter-spacing-2 p-3 rounded-0"
-                               value="Enviar Mensagem" onclick="whatsapp();">
-                    </div>
-                </form>
-            </div>
-            <div class="col-md-4">
-                <ul class="pb_contact_details_v1">
-                    <li>
-                        <span class="text-uppercase">Email</span>
-                        <a href="mailto:neimargoulart.adv@gmail.com">neimargoulart.adv@gmail.com</a>
-                    </li>
-                    <li>
-                        <span class="text-uppercase">Telefone/Whatsapp</span>
-                        <a target="_blank" href="https://wa.me/5551996034029">+55 51 99603-4029</a>
-                    </li>
-                    <!--              <li>-->
-                    <!--                <span class="text-uppercase">Fax</span>-->
-                    <!--                +30 976 1382 9922-->
-                    <!--              </li>-->
-                    <!--              <li>-->
-                    <!--                <span class="text-uppercase">Endereço</span>-->
-                    <!--                San Francisco, CA <br>-->
-                    <!--                4th Floor8 Lower  <br>-->
-                    <!--                San Francisco street, M1 50F-->
-                    <!--              </li>-->
-                </ul>
-            </div>
-        </div>
-
-    </div>
-</section>
-<!-- END section -->
-
-<footer class="pb_footer bg-light" role="contentinfo">
-    <div class="container">
-        <div class="row text-center">
-            <div class="col">
-                <ul class="list-inline">
-                    <li class="list-inline-item"><a target="_blank"
-                                                    href="https://www.facebook.com/neimargoulartadvocaciaprevidenciaria/"
-                                                    class="p-2"><i class="fa fa-facebook"></i></a></li>
-                    <li class="list-inline-item"><a target="_blank" href="https://wa.me/5551996034029" class="p-2"><i
-                            class="fa fa-whatsapp"></i></a></li>
-                    <li class="list-inline-item"><a target="_blank"
-                                                    href="https://www.linkedin.com/in/neimar-goulart-327686138/"
-                                                    class="p-2"><i class="fa fa-linkedin"></i></a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col text-center">
-                <p class="pb_font-14">&copy; 2017 <a href="https://uicookies.com/">Law</a>. All Rights Reserved.
-                    Designed by <a href="https://uicookies.com/">uiCookies</a></p>
-            </div>
-        </div>
-    </div>
-</footer>
-
-<!-- loader -->
-<div id="pb_loader" class="show fullscreen">
-    <svg class="circular" width="48px" height="48px">
-        <circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/>
-        <circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
-                stroke="#FDA04F"/>
-    </svg>
 </div>
+</header>
 
+<section id="e-inicio" class="hero" style="position: relative; overflow: hidden; background: #FFFFFF">
+<img class="hero-ft" src="images/neimar-retrato.jpg" alt="Dr. Neimar Goulart" style="position: absolute; top: 0; right: 0; bottom: 0; width: 58%; height: 100%; object-fit: cover; object-position: 55% 18%; display: block">
+<div class="hero-tx" style="position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 96px 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 26px; min-height: 820px"><div style="max-width: 620px; display: flex; flex-direction: column; gap: 26px">
+<span style="font-size: 14px; color: #5E5E5E">Advogado em Porto Alegre · Previdenciário e Sucessões</span>
+<h1 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5vw, 74px); line-height: 1; letter-spacing: -0.015em; color: #141414; text-wrap: balance">INSS ou herança: você não precisa enfrentar isso sozinho.</h1>
+<p style="margin: 0; font-size: 19px; color: #3D3D3D; max-width: 560px">Do pedido no INSS ao inventário, você fala direto com o Dr. Neimar Goulart, entende cada etapa e sabe o que esperar antes de decidir.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center">
+<a id="zap-hero" href="https://wa.me/5551996034029?text=Ol%C3%A1%2C%20Dr.%20Neimar.%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener" style="background: #1B2B45; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 17px 28px; border-radius: 2px">Conversar pelo WhatsApp</a>
+<a href="#e-areas" style="color: #141414; font-weight: 500; text-decoration: none; border-bottom: 1px solid #141414; padding-bottom: 2px">Ver áreas de atuação</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0; border-top: 1px solid #E4E4E4; margin-top: 18px">
+<div style="padding: 18px 20px 0 0"><p style="margin: 0; font-weight: 600; font-size: 15px">OAB/RS 113.326</p><p style="margin: 2px 0 0; font-size: 13.5px; color: #5E5E5E">Registro profissional</p></div>
+<div style="padding: 18px 20px 0 0"><p style="margin: 0; font-weight: 600; font-size: 15px">Especialização</p><p style="margin: 2px 0 0; font-size: 13.5px; color: #5E5E5E">Direito Previdenciário</p></div>
+<div style="padding: 18px 20px 0 0"><p style="margin: 0; font-weight: 600; font-size: 15px">Atendimento pessoal</p><p style="margin: 2px 0 0; font-size: 13.5px; color: #5E5E5E">Auxiliadora, Porto Alegre</p></div>
+</div>
+</div>
+</div>
+</section>
 
-<script src="assets/js/jquery.min.js"></script>
+<section style="background: #1B2B45; color: #FFFFFF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 104px 32px 96px">
+<h2 style="margin: 0 0 10px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1.05; color: #FFFFFF; text-wrap: balance">Você se reconhece em alguma destas situações?</h2>
+<p style="margin: 0 0 40px; color: #C9D3E3; max-width: 560px">São as dúvidas que mais aparecem no atendimento. Nenhuma delas precisa ser resolvida no escuro.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+<div style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
+<p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 25px; line-height: 1.25; color: #F5F2EC">"Recebi uma carta do INSS negando o benefício e não entendi o motivo."</p>
+<span style="font-size: 13px; font-weight: 600; color: #C9A66B">Benefício negado</span>
+</div>
+<div style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
+<p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 25px; line-height: 1.25; color: #F5F2EC">"Estou perto de completar o tempo, mas não sei se compensa pedir agora."</p>
+<span style="font-size: 13px; font-weight: 600; color: #C9A66B">Hora de se aposentar</span>
+</div>
+<div style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
+<p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 25px; line-height: 1.25; color: #F5F2EC">"Minha mãe deixou um apartamento e ninguém sabe por onde começar."</p>
+<span style="font-size: 13px; font-weight: 600; color: #C9A66B">Inventário</span>
+</div>
+<div style="background: #24375A; border-radius: 18px 18px 18px 4px; padding: 28px 26px; display: flex; flex-direction: column; gap: 18px; justify-content: space-between">
+<p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 25px; line-height: 1.25; color: #F5F2EC">"Quero decidir em vida como meus bens vão ficar para os filhos."</p>
+<span style="font-size: 13px; font-weight: 600; color: #C9A66B">Testamento e planejamento</span>
+</div>
+</div>
+<p style="margin: 40px 0 0; font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-size: 24px; color: #C9A66B">Você não precisa entender de leis. Precisa de alguém que entenda por você.</p>
+</div>
+</section>
 
-<script src="assets/js/popper.min.js"></script>
-<script src="assets/js/bootstrap.min.js"></script>
-<script src="assets/js/slick.min.js"></script>
+<section id="e-areas" style="max-width: 1280px; margin: 0 auto; padding: 112px 32px 96px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 64px; justify-content: space-between; align-items: flex-end; margin-bottom: 56px">
+<h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1; letter-spacing: -0.01em; color: #141414">No que o escritório atua</h2>
+<p style="margin: 0; max-width: 440px; color: #3D3D3D">Dois campos do Direito que aparecem em momentos decisivos da vida: a aposentadoria e a organização da herança.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 48px 72px">
+<div style="border-top: 1px solid #141414; padding-top: 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.04; color: #141414">Previdenciário</h3>
+<p style="margin: 0 0 18px; font-size: 18px; color: #3D3D3D">Para buscar junto ao INSS aquilo que as suas contribuições construíram.</p>
+<ul style="margin: 0; padding: 0; list-style: none; border-top: 1px solid #D0D0D0"><li style="display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #D0D0D0; font-size: 16.5px; color: #141414"><span aria-hidden="true" style="flex: none; width: 14px; height: 1px; background: #1B2B45; transform: translateY(-4px)"></span><span>Pedido de aposentadoria por idade ou por tempo de contribuição</span></li><li style="display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #D0D0D0; font-size: 16.5px; color: #141414"><span aria-hidden="true" style="flex: none; width: 14px; height: 1px; background: #1B2B45; transform: translateY(-4px)"></span><span>Cálculo do melhor momento para se aposentar</span></li><li style="display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #D0D0D0; font-size: 16.5px; color: #141414"><span aria-hidden="true" style="flex: none; width: 14px; height: 1px; background: #1B2B45; transform: translateY(-4px)"></span><span>Revisão quando o valor do benefício parece errado</span></li><li style="display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #D0D0D0; font-size: 16.5px; color: #141414"><span aria-hidden="true" style="flex: none; width: 14px; height: 1px; background: #1B2B45; transform: translateY(-4px)"></span><span>Benefícios por incapacidade, como auxílio-doença e aposentadoria por invalidez</span></li><li style="display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #D0D0D0; font-size: 16.5px; color: #141414"><span aria-hidden="true" style="flex: none; width: 14px; height: 1px; background: #1B2B45; transform: translateY(-4px)"></span><span>Pensão por morte e benefício assistencial (BPC/LOAS)</span></li></ul>
+</div>
+<div style="border-top: 1px solid #141414; padding-top: 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.04; color: #141414">Sucessões</h3>
+<p style="margin: 0 0 18px; font-size: 18px; color: #3D3D3D">Para organizar a herança com segurança, depois de uma perda ou ainda em vida.</p>
+<ul style="margin: 0; padding: 0; list-style: none; border-top: 1px solid #D0D0D0"><li style="display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #D0D0D0; font-size: 16.5px; color: #141414"><span aria-hidden="true" style="flex: none; width: 14px; height: 1px; background: #1B2B45; transform: translateY(-4px)"></span><span>Inventário em cartório ou na Justiça</span></li><li style="display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #D0D0D0; font-size: 16.5px; color: #141414"><span aria-hidden="true" style="flex: none; width: 14px; height: 1px; background: #1B2B45; transform: translateY(-4px)"></span><span>Divisão dos bens entre os herdeiros</span></li><li style="display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #D0D0D0; font-size: 16.5px; color: #141414"><span aria-hidden="true" style="flex: none; width: 14px; height: 1px; background: #1B2B45; transform: translateY(-4px)"></span><span>Elaboração de testamento</span></li><li style="display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #D0D0D0; font-size: 16.5px; color: #141414"><span aria-hidden="true" style="flex: none; width: 14px; height: 1px; background: #1B2B45; transform: translateY(-4px)"></span><span>Planejamento da herança em vida</span></li><li style="display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #D0D0D0; font-size: 16.5px; color: #141414"><span aria-hidden="true" style="flex: none; width: 14px; height: 1px; background: #1B2B45; transform: translateY(-4px)"></span><span>Acompanhamento da família durante todo o processo</span></li></ul>
+</div>
+</div>
+</section>
 
-<script src="assets/js/jquery.waypoints.min.js"></script>
-<script src="assets/js/jquery.easing.1.3.js"></script>
+<section id="e-sobre" style="background: #F4F4F2">
+<div style="max-width: 1280px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 56px 80px; align-items: center">
+<img src="images/neimar-poltrona.jpg" alt="Dr. Neimar Goulart sentado em poltrona azul" style="display: block; flex: 1 1 340px; max-width: 460px; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% 30%">
+<div style="flex: 999 1 480px; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1">Dr. Neimar Goulart</h2>
+<p style="margin: 0; font-size: 19px; color: #3D3D3D; max-width: 600px">No escritório da Auxiliadora, é ele quem recebe cada cliente, estuda os documentos e conduz o caso do começo ao fim. As explicações vêm em linguagem simples, para que você entenda o que está sendo feito e por quê.</p>
+<div style="border-top: 1px solid #141414; margin-top: 6px">
+<div style="padding: 14px 0; border-bottom: 1px solid #D0D0D0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px"><span style="font-weight: 600">Bacharel em Direito</span><span style="color: #5E5E5E">Universidade Ritter dos Reis</span></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #D0D0D0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px"><span style="font-weight: 600">Especialização em Direito Previdenciário</span><span style="color: #5E5E5E">IAPA JUS, São Paulo</span></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #D0D0D0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px"><span style="font-weight: 600">Pós-graduação em Família e Sucessões</span><span style="color: #5E5E5E">FMP</span></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #D0D0D0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px"><span style="font-weight: 600">Comissão da Jovem Advocacia</span><span style="color: #5E5E5E">OAB/RS, 2019–2021</span></div>
+</div>
+</div>
+</div>
+</section>
 
-<script src="assets/js/main.js"></script>
+<section style="max-width: 1280px; margin: 0 auto; padding: 112px 32px 0">
+<h2 style="margin: 0 0 48px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1">Do primeiro contato ao fim do caso</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 48px">
+<div style="border-top: 1px solid #141414; padding-top: 20px"><p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 30px">Você explica</p><p style="margin: 8px 0 0; color: #3D3D3D">Mande uma mensagem ou marque um horário e conte o que aconteceu, com as suas palavras.</p></div>
+<div style="border-top: 1px solid #141414; padding-top: 20px"><p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 30px">O caso é estudado</p><p style="margin: 8px 0 0; color: #3D3D3D">Documentos, extrato de contribuições do INSS ou relação de bens são analisados para mostrar as opções reais.</p></div>
+<div style="border-top: 1px solid #141414; padding-top: 20px"><p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 30px">Você acompanha</p><p style="margin: 8px 0 0; color: #3D3D3D">A cada novidade, você recebe notícia, sem precisar ligar para perguntar.</p></div>
+</div>
+</section>
 
+<section id="e-duvidas" style="max-width: 1280px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 32px 80px">
+<h2 style="margin: 0; flex: 1 1 300px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1">Perguntas frequentes</h2>
+<div style="flex: 2 1 560px; border-top: 1px solid #141414">
+<details open="" style="border-bottom: 1px solid #D0D0D0; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 20px; font-weight: 600; font-size: 19px">Tive o benefício negado pelo INSS. E agora?<span class="mais" style="font-weight: 400; color: #1B2B45">+</span></summary><p style="margin: 10px 0 0; color: #3D3D3D">Uma negativa não encerra o assunto. Dependendo do motivo, é possível recorrer no próprio INSS ou levar o pedido à Justiça. A carta de indeferimento é o ponto de partida para avaliar o caminho.</p></details>
+<details style="border-bottom: 1px solid #D0D0D0; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 20px; font-weight: 600; font-size: 19px">Todo inventário precisa passar pela Justiça?<span class="mais" style="font-weight: 400; color: #1B2B45">+</span></summary><p style="margin: 10px 0 0; color: #3D3D3D">Não necessariamente. Quando os herdeiros estão de acordo, muitas vezes ele pode ser feito em cartório, o que costuma ser mais rápido. A situação da família é que define a opção.</p></details>
+<details style="border-bottom: 1px solid #D0D0D0; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 20px; font-weight: 600; font-size: 19px">O que levar na primeira conversa?<span class="mais" style="font-weight: 400; color: #1B2B45">+</span></summary><p style="margin: 10px 0 0; color: #3D3D3D">Documento de identidade e o que você já tiver sobre o assunto, como cartas do INSS ou papéis dos bens. Se faltar algo, você recebe a lista do que providenciar.</p></details>
+<details style="border-bottom: 1px solid #D0D0D0; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 20px; font-weight: 600; font-size: 19px">Como chegar ao escritório?<span class="mais" style="font-weight: 400; color: #1B2B45">+</span></summary><p style="margin: 10px 0 0; color: #3D3D3D">Av. Carlos Gomes, 111, 11º andar, no bairro Auxiliadora, em Porto Alegre.</p></details>
+</div>
+</section>
+
+<section style="background: #1B2B45; color: #FFFFFF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 104px 32px 56px; display: flex; flex-wrap: wrap; gap: 40px 80px; align-items: flex-end">
+<div style="flex: 999 1 520px; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5vw, 72px); line-height: 1; text-wrap: balance">Conte o que está acontecendo.</h2>
+<a href="https://wa.me/5551996034029?text=Ol%C3%A1%2C%20Dr.%20Neimar.%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener" style="align-self: flex-start; background: #FFFFFF; color: #1B2B45; text-decoration: none; font-weight: 600; font-size: 16px; padding: 17px 28px; border-radius: 2px">Conversar pelo WhatsApp</a>
+</div>
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; border-top: 1px solid #3D5074; font-size: 16px">
+<div style="padding: 14px 0; border-bottom: 1px solid #3D5074; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span style="color: #C9D3E3">WhatsApp</span><a href="https://wa.me/5551996034029" target="_blank" rel="noopener" style="color: #FFFFFF; text-decoration: none">(51) 99603-4029</a></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #3D5074; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span style="color: #C9D3E3">E-mail</span><a href="mailto:neimargoulart.adv@gmail.com" style="color: #FFFFFF; text-decoration: none; overflow-wrap: anywhere">neimargoulart.adv@gmail.com</a></div>
+<div style="padding: 14px 0; border-bottom: 1px solid #3D5074; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span style="color: #C9D3E3">Escritório</span><span style="text-align: right">Av. Carlos Gomes, 111, 11º andar<br>Auxiliadora, Porto Alegre</span></div>
+</div>
+</div>
+<div style="max-width: 1280px; margin: 0 auto; padding: 20px 32px 28px; display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; font-size: 13px; color: #C9D3E3">
+<span>Neimar Goulart Advocacia · OAB/RS 113.326</span>
+<span>Site de caráter informativo, conforme o Provimento 205/2021 da OAB. Nenhuma informação aqui representa promessa de resultado.</span>
+</div>
+</section>
+
+</div>
+<a class="zap-float" id="zap-float" href="https://wa.me/5551996034029?text=Ol%C3%A1%2C%20Dr.%20Neimar.%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp com o Dr. Neimar Goulart" title="Conversar pelo WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
 </body>
 </html>
