@@ -19,6 +19,16 @@ a:focus-visible,summary:focus-visible{outline:2px solid #1B2B45;outline-offset:3
 </style>
 <style>html{scroll-behavior:smooth}img{max-width:100%}</style>
 <style>
+.br-d{display:none}
+@media(min-width:821px){
+.hero-tx{min-height:clamp(560px,calc(100svh - 85px),820px)!important;padding-top:clamp(32px,6svh,96px)!important;padding-bottom:clamp(32px,6svh,96px)!important}
+.hero-tx h1{font-size:clamp(44px,min(5vw,8svh),74px)!important}
+.hero-ft{object-position:55% 0%!important}
+.hero-tx h1{white-space:nowrap!important;text-wrap:nowrap!important}
+.br-d{display:inline}
+}
+</style>
+<style>
 .zap-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.22);transition:background .2s}
 .zap-float:hover{background:#1EBE5B}.zap-float:focus-visible{outline:2px solid #1B2B45;outline-offset:3px}
 @media(max-width:600px){.zap-head{display:none!important}}
@@ -94,7 +104,7 @@ header a[href="#e-inicio"]>span:last-child{padding-left:8px!important}
 <img class="hero-ft" src="images/neimar-retrato.jpg" alt="Dr. Neimar Goulart" style="position: absolute; top: 0; right: 0; bottom: 0; width: 58%; height: 100%; object-fit: cover; object-position: 55% 18%; display: block">
 <div class="hero-tx m-px m-pb" style="position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 96px 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 26px; min-height: 820px"><div style="max-width: 620px; display: flex; flex-direction: column; gap: 26px">
 <span class="hero-eyebrow" style="font-size: 14px; color: #5E5E5E">Advogado em Porto Alegre · Previdenciário e Sucessões</span>
-<h1 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5vw, 74px); line-height: 1; letter-spacing: -0.015em; color: #141414; text-wrap: balance">INSS ou herança: você não precisa enfrentar isso sozinho.</h1>
+<h1 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5vw, 74px); line-height: 1; letter-spacing: -0.015em; color: #141414; text-wrap: balance">INSS ou herança:<br class="br-d"> você não precisa<br class="br-d"> enfrentar isso sozinho.</h1>
 <p style="margin: 0; font-size: 19px; color: #3D3D3D; max-width: 560px">Do pedido no INSS ao inventário, você fala direto com o Dr. Neimar Goulart, entende cada etapa e sabe o que esperar antes de decidir.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center">
 <a id="zap-hero" href="https://wa.me/5551996034029?text=Ol%C3%A1%2C%20Dr.%20Neimar.%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener" style="background: #1B2B45; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 17px 28px; border-radius: 2px">Conversar pelo WhatsApp</a>
