@@ -12,7 +12,7 @@ Publicado em **https://neimargoulart.adv.br** via GitHub Pages, a partir da bran
 | `images/` | Fotos usadas na página (`neimar-retrato.jpg` no início, `neimar-poltrona.jpg` na seção sobre o Dr. Neimar), em 2400px |
 | `artigos.html` | Página de artigos. A lista entre `ARTIGOS:INICIO` e `ARTIGOS:FIM` é gerada automaticamente, não edite à mão |
 | `scripts/atualizar_artigos.py` | Lê o feed do Substack (`neimargoulart.substack.com`) e atualiza a lista em `artigos.html` |
-| `.github/workflows/artigos.yml` | Roda o script a cada hora no GitHub Actions e faz commit quando a lista muda. Pode ser disparado à mão em *Actions → Atualizar artigos* |
+| `.github/workflows/artigos.yml` | Automação no GitHub Actions, hoje **sem agendamento**: o Substack bloqueia (HTTP 403) os servidores do GitHub. Para atualizar a lista, rode `python3 scripts/atualizar_artigos.py` no seu computador e faça commit e push do `artigos.html` |
 | `images/*.webp` | Versões leves das fotos em vários tamanhos; o navegador escolhe a adequada à tela (`srcset`). Ao trocar uma foto, gere de novo com `cwebp` |
 | `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png` | Ícone "NG" da aba do navegador e da tela inicial do celular |
 | `og-image.jpg` | Imagem (1200×630) que aparece quando o link do site é compartilhado no WhatsApp e em redes sociais |
