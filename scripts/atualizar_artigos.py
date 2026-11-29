@@ -38,15 +38,28 @@ except Exception:  # sem base de fusos: Brasília não tem horário de verão de
     FUSO = timezone(timedelta(hours=-3))
 
 
+HEADERS = {
+    # O Substack recusa (HTTP 403) pedidos de servidores de nuvem que não parecem navegador.
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "Accept": "application/rss+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.5",
+    "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8",
+}
+
+
 def baixar_feed() -> bytes:
-    # O Substack guarda o feed em cache por alguns minutos; o parâmetro força a versão atual.
-    url = f"{FEED_URL}?t={int(time.time())}"
-    req = urllib.request.Request(url, headers={
-        "User-Agent": "atualizar-artigos/1.0",
-        "Cache-Control": "no-cache",
-    })
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read()
+    # Primeiro com parâmetro anti-cache (o Substack guarda o feed por alguns minutos);
+    # se for recusado, tenta o endereço simples.
+    tentativas = [f"{FEED_URL}?t={int(time.time())}", FEED_URL]
+    erros = []
+    for url in tentativas:
+        req = urllib.request.Request(url, headers=HEADERS)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return resp.read()
+        except Exception as erro:
+            erros.append(f"{url}: {erro}")
+    raise RuntimeError("; ".join(erros))
 
 
 def texto(item: ET.Element, tag: str) -> str:
