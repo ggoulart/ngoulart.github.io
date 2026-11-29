@@ -10,7 +10,13 @@ Publicado em **https://neimargoulart.adv.br** via GitHub Pages, a partir da bran
 |---|---|
 | `index.html` | A página inteira: HTML, CSS e o pequeno script do Google Analytics, sem build nem dependências locais |
 | `images/` | Fotos usadas na página (`neimar-retrato.jpg` no início, `neimar-poltrona.jpg` na seção sobre o Dr. Neimar), em 2400px |
+| `artigos.html` | Página de artigos. A lista entre `ARTIGOS:INICIO` e `ARTIGOS:FIM` é gerada automaticamente, não edite à mão |
+| `scripts/atualizar_artigos.py` | Lê o feed do Substack (`neimargoulart.substack.com`) e atualiza a lista em `artigos.html` |
+| `.github/workflows/artigos.yml` | Roda o script a cada hora no GitHub Actions e faz commit quando a lista muda. Pode ser disparado à mão em *Actions → Atualizar artigos* |
+| `images/*.webp` | Versões leves das fotos em vários tamanhos; o navegador escolhe a adequada à tela (`srcset`). Ao trocar uma foto, gere de novo com `cwebp` |
 | `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png` | Ícone "NG" da aba do navegador e da tela inicial do celular |
+| `og-image.jpg` | Imagem (1200×630) que aparece quando o link do site é compartilhado no WhatsApp e em redes sociais |
+| `robots.txt`, `sitemap.xml` | Indicam ao Google as páginas do site. Ao criar uma página nova, inclua-a no `sitemap.xml` |
 | `CNAME` | Domínio próprio usado pelo GitHub Pages |
 | `assets/images/` | Fotos originais do Dr. Neimar em alta resolução (`capa1.jpg` e `sobre.jpg`, de onde saíram as de `images/`), as versões comprimidas `_low` e a foto `capa2.jpg`. A página não usa esta pasta diretamente |
 
