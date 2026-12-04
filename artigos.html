@@ -113,6 +113,16 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-WPZMNR2FK9');
+// Registra cliques de contato (WhatsApp, telefone, e-mail) como eventos no Analytics
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  var h = a.getAttribute('href');
+  var ev = /^https:\/\/wa\.me\//.test(h) ? 'clique_whatsapp'
+         : h.indexOf('tel:') === 0 ? 'clique_telefone'
+         : h.indexOf('mailto:') === 0 ? 'clique_email' : null;
+  if (ev) gtag('event', ev, { link_url: h, link_text: (a.textContent || a.getAttribute('aria-label') || '').trim().slice(0, 100) });
+});
 </script>
 </head>
 <body>
@@ -176,7 +186,7 @@ gtag('config', 'G-WPZMNR2FK9');
 
 <footer>
 <div class="wrap">
-<span>Neimar Goulart Advocacia · OAB/RS 113.326 · <a href="/">Página inicial</a></span>
+<span>Neimar Goulart Advocacia · OAB/RS 113.326 · <a href="/">Página inicial</a> · <a href="privacidade.html">Privacidade</a></span>
 <span>Conteúdo de caráter informativo, conforme o Provimento 205/2021 da OAB. Os textos não substituem a análise de um caso concreto nem representam promessa de resultado.</span>
 </div>
 </footer>

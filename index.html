@@ -119,6 +119,16 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-WPZMNR2FK9');
+// Registra cliques de contato (WhatsApp, telefone, e-mail) como eventos no Analytics
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  var h = a.getAttribute('href');
+  var ev = /^https:\/\/wa\.me\//.test(h) ? 'clique_whatsapp'
+         : h.indexOf('tel:') === 0 ? 'clique_telefone'
+         : h.indexOf('mailto:') === 0 ? 'clique_email' : null;
+  if (ev) gtag('event', ev, { link_url: h, link_text: (a.textContent || a.getAttribute('aria-label') || '').trim().slice(0, 100) });
+});
 </script>
 <style>
 @media(max-width:600px){
@@ -294,7 +304,7 @@ header a[href="#e-inicio"]>span:last-child{padding-left:8px!important}
 </div>
 </div>
 <div class="m-px m-foot" style="max-width: 1280px; margin: 0 auto; padding: 20px 32px 28px; display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; font-size: 13px; color: #C9D3E3">
-<span>Neimar Goulart Advocacia · OAB/RS 113.326 · <a href="artigos.html" style="color: #FFFFFF">Artigos</a></span>
+<span>Neimar Goulart Advocacia · OAB/RS 113.326 · <a href="artigos.html" style="color: #FFFFFF">Artigos</a> · <a href="privacidade.html" style="color: #FFFFFF">Privacidade</a></span>
 <span>Site de caráter informativo, conforme o Provimento 205/2021 da OAB. Nenhuma informação aqui representa promessa de resultado.</span>
 </div>
 </section>
